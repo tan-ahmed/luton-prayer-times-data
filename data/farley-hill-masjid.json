@@ -2,15 +2,6 @@
   "mosqueName": "Farley Hill Masjid",
   "timings": [
     {
-      "day": "Saturday",
-      "date": "28-11-2026",
-      "fajr": "07:00",
-      "zuhr": "13:00",
-      "asr": "14:45",
-      "magrib": "16:00",
-      "isha": "19:00"
-    },
-    {
       "day": "Sunday",
       "date": "29-11-2026",
       "fajr": "07:00",
@@ -29,6 +20,6 @@
       "isha": "19:00"
     }
   ],
-  "lastChecked": "2026-11-28T05:40:41.351Z",
+  "lastChecked": "2026-11-29T04:48:38.501Z",
   "isStale": false
 }
