@@ -2,23 +2,6 @@
   "mosqueName": "Luton Central Masjid",
   "timings": [
     {
-      "day": "Monday",
-      "date": "30-11-2026",
-      "fajr": "06:45",
-      "zuhr": "13:00",
-      "asr": "14:45",
-      "magrib": "15:58",
-      "isha": "18:45",
-      "sunrise": "07:45",
-      "begins": {
-        "fajr": "06:04",
-        "zuhr": "11:55",
-        "asr": "14:08",
-        "magrib": "15:58",
-        "isha": "17:34"
-      }
-    },
-    {
       "day": "Tuesday",
       "date": "01-12-2026",
       "fajr": "06:45",
@@ -34,8 +17,25 @@
         "magrib": "15:57",
         "isha": "17:34"
       }
+    },
+    {
+      "day": "Wednesday",
+      "date": "02-12-2026",
+      "fajr": "06:45",
+      "zuhr": "13:00",
+      "asr": "14:45",
+      "magrib": "15:57",
+      "isha": "18:45",
+      "sunrise": "07:48",
+      "begins": {
+        "fajr": "06:07",
+        "zuhr": "11:56",
+        "asr": "14:07",
+        "magrib": "15:57",
+        "isha": "17:33"
+      }
     }
   ],
-  "lastChecked": "2026-11-30T05:23:01.343Z",
+  "lastChecked": "2026-12-01T09:43:12.124Z",
   "isStale": false
 }
