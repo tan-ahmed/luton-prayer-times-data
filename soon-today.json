@@ -1,6 +1,6 @@
 {
   "date": "02-12-2026",
-  "lastUpdated": "2026-12-02T21:28:09.258Z",
+  "lastUpdated": "2026-12-02T23:20:36.829Z",
   "mosques": [
     {
       "name": "Al Furqan",
@@ -80,17 +80,6 @@
       }
     },
     {
-      "name": "Farley Hill Masjid",
-      "slug": "farley-hill-masjid",
-      "jamah": {
-        "fajr": "07:15",
-        "zuhr": "13:00",
-        "asr": "14:45",
-        "magrib": "15:57",
-        "isha": "19:00"
-      }
-    },
-    {
       "name": "Hockwell Ring Masjid",
       "slug": "hockwell-ring-masjid",
       "jamah": {
@@ -110,17 +99,6 @@
         "asr": "15:00",
         "magrib": "15:59",
         "isha": "19:30"
-      }
-    },
-    {
-      "name": "Jamia Al-Akbaria",
-      "slug": "jamia-al-akbaria",
-      "jamah": {
-        "fajr": "06:45",
-        "zuhr": "13:00",
-        "asr": "14:45",
-        "magrib": "15:57",
-        "isha": "18:45"
       }
     },
     {
@@ -263,17 +241,6 @@
         "zuhr": "13:00",
         "asr": "14:45",
         "magrib": "16:00",
-        "isha": "19:30"
-      }
-    },
-    {
-      "name": "Yusuf Hall",
-      "slug": "yusuf-hall",
-      "jamah": {
-        "fajr": "07:00",
-        "zuhr": "12:45",
-        "asr": "14:30",
-        "magrib": "15:57",
         "isha": "19:30"
       }
     },
