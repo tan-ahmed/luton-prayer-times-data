@@ -2,23 +2,6 @@
   "mosqueName": "Faizan-e-Mushkil Kusha",
   "timings": [
     {
-      "day": "Tuesday",
-      "date": "01-12-2026",
-      "fajr": "07:00",
-      "zuhr": "13:35",
-      "asr": "14:45",
-      "magrib": "16:01",
-      "isha": "19:50",
-      "sunrise": "07:44",
-      "begins": {
-        "fajr": "05:44",
-        "zuhr": "11:51",
-        "asr": "14:10",
-        "magrib": "15:58",
-        "isha": "17:58"
-      }
-    },
-    {
       "day": "Wednesday",
       "date": "02-12-2026",
       "fajr": "07:00",
@@ -34,8 +17,25 @@
         "magrib": "15:57",
         "isha": "17:57"
       }
+    },
+    {
+      "day": "Thursday",
+      "date": "03-12-2026",
+      "fajr": "07:00",
+      "zuhr": "13:35",
+      "asr": "14:45",
+      "magrib": "15:59",
+      "isha": "19:50",
+      "sunrise": "07:46",
+      "begins": {
+        "fajr": "05:46",
+        "zuhr": "11:52",
+        "asr": "14:09",
+        "magrib": "15:56",
+        "isha": "17:57"
+      }
     }
   ],
-  "lastChecked": "2026-12-01T09:48:52.584Z",
+  "lastChecked": "2026-12-02T21:27:41.783Z",
   "isStale": false
 }
