@@ -2,23 +2,6 @@
   "mosqueName": "Al Furqan",
   "timings": [
     {
-      "day": "Wednesday",
-      "date": "02-12-2026",
-      "fajr": "06:45",
-      "zuhr": "12:45",
-      "asr": "14:15",
-      "magrib": "15:59",
-      "isha": "20:00",
-      "sunrise": "07:48",
-      "begins": {
-        "fajr": "06:07",
-        "zuhr": "11:56",
-        "asr": "13:36",
-        "magrib": "15:57",
-        "isha": "17:31"
-      }
-    },
-    {
       "day": "Thursday",
       "date": "03-12-2026",
       "fajr": "06:45",
@@ -34,8 +17,25 @@
         "magrib": "15:57",
         "isha": "17:31"
       }
+    },
+    {
+      "day": "Friday",
+      "date": "04-12-2026",
+      "fajr": "06:45",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "15:57",
+      "isha": "20:00",
+      "sunrise": "07:50",
+      "begins": {
+        "fajr": "06:10",
+        "zuhr": "11:57",
+        "asr": "13:35",
+        "magrib": "15:55",
+        "isha": "17:31"
+      }
     }
   ],
-  "lastChecked": "2026-12-02T23:20:12.601Z",
+  "lastChecked": "2026-12-03T02:00:51.761Z",
   "isStale": false
 }
