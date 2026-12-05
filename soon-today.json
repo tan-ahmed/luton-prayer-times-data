@@ -1,6 +1,6 @@
 {
-  "date": "04-12-2026",
-  "lastUpdated": "2026-12-04T04:07:40.226Z",
+  "date": "05-12-2026",
+  "lastUpdated": "2026-12-05T01:28:53.743Z",
   "mosques": [
     {
       "name": "Al Furqan",
@@ -20,7 +20,7 @@
         "fajr": "07:00",
         "zuhr": "12:45",
         "asr": "14:45",
-        "magrib": "15:56",
+        "magrib": "15:55",
         "isha": "18:45"
       }
     },
@@ -42,7 +42,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "15:00",
-        "magrib": "15:58",
+        "magrib": "15:57",
         "isha": "19:30"
       }
     },
@@ -53,7 +53,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "14:50",
-        "magrib": "15:58",
+        "magrib": "15:57",
         "isha": "19:30"
       }
     },
@@ -64,7 +64,7 @@
         "fajr": "07:00",
         "zuhr": "13:15",
         "asr": "14:50",
-        "magrib": "15:58",
+        "magrib": "15:57",
         "isha": "19:00"
       }
     },
@@ -73,7 +73,7 @@
       "slug": "faizan-e-mushkil-kusha",
       "jamah": {
         "fajr": "07:00",
-        "zuhr": "12:30",
+        "zuhr": "13:35",
         "asr": "14:45",
         "magrib": "15:59",
         "isha": "19:50"
@@ -86,7 +86,7 @@
         "fajr": "07:15",
         "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:56",
+        "magrib": "15:55",
         "isha": "19:00"
       }
     },
@@ -97,7 +97,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "14:30",
-        "magrib": "16:01",
+        "magrib": "16:00",
         "isha": "19:15"
       }
     },
@@ -108,7 +108,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "15:00",
-        "magrib": "15:58",
+        "magrib": "15:57",
         "isha": "19:30"
       }
     },
@@ -117,9 +117,9 @@
       "slug": "jamia-al-akbaria",
       "jamah": {
         "fajr": "06:45",
-        "zuhr": "12:00",
+        "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:56",
+        "magrib": "15:55",
         "isha": "18:45"
       }
     },
@@ -130,7 +130,7 @@
         "fajr": "06:45",
         "zuhr": "13:00",
         "asr": "14:30",
-        "magrib": "15:56",
+        "magrib": "15:55",
         "isha": "18:30"
       }
     },
@@ -138,10 +138,10 @@
       "name": "Kokni Masjid",
       "slug": "kokni-masjid",
       "jamah": {
-        "fajr": "06:45",
+        "fajr": "07:00",
         "zuhr": "12:30",
         "asr": "14:30",
-        "magrib": "15:57",
+        "magrib": "15:55",
         "isha": "18:30"
       }
     },
@@ -163,7 +163,7 @@
         "fajr": "06:45",
         "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:56",
+        "magrib": "15:55",
         "isha": "18:45"
       }
     },
@@ -185,7 +185,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "14:30",
-        "magrib": "15:58",
+        "magrib": "15:57",
         "isha": "19:30"
       }
     },
@@ -194,9 +194,9 @@
       "slug": "masjid-al-huda",
       "jamah": {
         "fajr": "06:45",
-        "zuhr": "13:15",
-        "asr": "13:36",
-        "magrib": "16:02",
+        "zuhr": "12:30",
+        "asr": "14:00",
+        "magrib": "16:00",
         "isha": "19:00"
       }
     },
@@ -216,9 +216,9 @@
       "slug": "masjid-bilal",
       "jamah": {
         "fajr": "07:15",
-        "zuhr": "13:00",
+        "zuhr": "13:15",
         "asr": "14:45",
-        "magrib": "15:58",
+        "magrib": "15:57",
         "isha": "19:15"
       }
     },
@@ -227,10 +227,10 @@
       "slug": "masjid-irshad",
       "jamah": {
         "fajr": "06:45",
-        "zuhr": "12:30",
+        "zuhr": "13:00",
         "asr": "14:15",
-        "magrib": "15:56",
-        "isha": "19:15"
+        "magrib": "15:55",
+        "isha": "18:00"
       }
     },
     {
@@ -240,8 +240,19 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:56",
+        "magrib": "15:55",
         "isha": "18:30"
+      }
+    },
+    {
+      "name": "Masjid-e-Ali",
+      "slug": "masjid-e-ali",
+      "jamah": {
+        "fajr": "06:30",
+        "zuhr": "11:54",
+        "asr": "",
+        "magrib": "18:00",
+        "isha": ""
       }
     },
     {
@@ -251,7 +262,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "15:00",
-        "magrib": "15:58",
+        "magrib": "15:57",
         "isha": "19:30"
       }
     },
@@ -262,7 +273,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:59",
+        "magrib": "15:58",
         "isha": "19:30"
       }
     },
@@ -271,9 +282,9 @@
       "slug": "yusuf-hall",
       "jamah": {
         "fajr": "07:00",
-        "zuhr": "12:20",
+        "zuhr": "12:45",
         "asr": "14:30",
-        "magrib": "15:56",
+        "magrib": "15:55",
         "isha": "19:30"
       }
     },
@@ -284,7 +295,7 @@
         "fajr": "06:40",
         "zuhr": "13:15",
         "asr": "14:45",
-        "magrib": "15:58",
+        "magrib": "15:57",
         "isha": "20:00"
       }
     },
@@ -295,13 +306,13 @@
         "fajr": "07:00",
         "zuhr": "13:15",
         "asr": "14:45",
-        "magrib": "15:58",
-        "isha": "19:40"
+        "magrib": "15:57",
+        "isha": "18:00"
       }
     }
   ],
   "tomorrow": {
-    "date": "05-12-2026",
+    "date": "06-12-2026",
     "mosques": [
       {
         "name": "Al Furqan",
@@ -371,7 +382,7 @@
       {
         "name": "Leagrave Hall Masjid",
         "slug": "leagrave-hall-masjid",
-        "fajr": "06:45"
+        "fajr": "07:00"
       },
       {
         "name": "Luton Central Masjid",
@@ -381,7 +392,7 @@
       {
         "name": "Luton Islamic Centre",
         "slug": "luton-islamic-centre",
-        "fajr": "06:43"
+        "fajr": "06:44"
       },
       {
         "name": "Madinah Masjid",
@@ -412,6 +423,11 @@
         "name": "Masjid Suffa-Tul-Islam",
         "slug": "masjid-suffa-tul-islam",
         "fajr": "07:00"
+      },
+      {
+        "name": "Masjid-e-Ali",
+        "slug": "masjid-e-ali",
+        "fajr": "06:30"
       },
       {
         "name": "Masjid-e-Noor",
