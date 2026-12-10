@@ -2,15 +2,6 @@
   "mosqueName": "Masjid-e-Ali",
   "timings": [
     {
-      "day": "Wednesday",
-      "date": "09-12-2026",
-      "fajr": "06:30",
-      "zuhr": "11:56",
-      "asr": "",
-      "magrib": "18:00",
-      "isha": ""
-    },
-    {
       "day": "Thursday",
       "date": "10-12-2026",
       "fajr": "06:30",
@@ -209,6 +200,6 @@
       "isha": ""
     }
   ],
-  "lastChecked": "2026-12-09T16:26:08.531Z",
+  "lastChecked": "2026-12-10T14:21:50.151Z",
   "isStale": false
 }
