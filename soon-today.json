@@ -1,6 +1,6 @@
 {
   "date": "10-12-2026",
-  "lastUpdated": "2026-12-10T14:21:52.312Z",
+  "lastUpdated": "2026-12-10T15:58:25.770Z",
   "mosques": [
     {
       "name": "Al Hira Centre",
@@ -64,7 +64,7 @@
         "fajr": "07:00",
         "zuhr": "13:35",
         "asr": "14:45",
-        "magrib": "16:11",
+        "magrib": "15:57",
         "isha": "19:50"
       }
     },

@@ -7,7 +7,7 @@
       "fajr": "07:00",
       "zuhr": "13:35",
       "asr": "14:45",
-      "magrib": "16:11",
+      "magrib": "15:57",
       "isha": "19:50",
       "sunrise": "07:55",
       "begins": {
@@ -36,6 +36,6 @@
       }
     }
   ],
-  "lastChecked": "2026-12-10T14:21:38.273Z",
+  "lastChecked": "2026-12-10T15:58:06.310Z",
   "isStale": false
 }
