@@ -1,6 +1,6 @@
 {
   "date": "12-12-2026",
-  "lastUpdated": "2026-12-12T16:02:15.851Z",
+  "lastUpdated": "2026-12-12T18:02:06.237Z",
   "mosques": [
     {
       "name": "Al Hira Centre",
@@ -116,9 +116,9 @@
       "name": "Jamia Islamia Ghousia Trust",
       "slug": "jamia-islamia-ghousia-trust",
       "jamah": {
-        "fajr": "06:45",
+        "fajr": "06:30",
         "zuhr": "13:00",
-        "asr": "14:30",
+        "asr": "15:00",
         "magrib": "15:54",
         "isha": "18:30"
       }
@@ -345,7 +345,7 @@
       {
         "name": "Jamia Islamia Ghousia Trust",
         "slug": "jamia-islamia-ghousia-trust",
-        "fajr": "06:45"
+        "fajr": "06:30"
       },
       {
         "name": "Kokni Masjid",
