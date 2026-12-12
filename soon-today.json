@@ -1,6 +1,6 @@
 {
-  "date": "11-12-2026",
-  "lastUpdated": "2026-12-11T19:21:16.802Z",
+  "date": "12-12-2026",
+  "lastUpdated": "2026-12-12T14:43:44.583Z",
   "mosques": [
     {
       "name": "Al Hira Centre",
@@ -62,7 +62,7 @@
       "slug": "faizan-e-mushkil-kusha",
       "jamah": {
         "fajr": "07:00",
-        "zuhr": "12:30",
+        "zuhr": "13:35",
         "asr": "14:45",
         "magrib": "15:57",
         "isha": "19:50"
@@ -106,7 +106,7 @@
       "slug": "jamia-al-akbaria",
       "jamah": {
         "fajr": "06:45",
-        "zuhr": "12:00",
+        "zuhr": "13:00",
         "asr": "14:45",
         "magrib": "15:54",
         "isha": "18:45"
@@ -172,8 +172,8 @@
       "slug": "masjid-al-huda",
       "jamah": {
         "fajr": "06:45",
-        "zuhr": "13:15",
-        "asr": "13:35",
+        "zuhr": "12:30",
+        "asr": "14:00",
         "magrib": "15:59",
         "isha": "19:00"
       }
@@ -194,7 +194,7 @@
       "slug": "masjid-bilal",
       "jamah": {
         "fajr": "07:15",
-        "zuhr": "13:00",
+        "zuhr": "13:15",
         "asr": "14:45",
         "magrib": "15:56",
         "isha": "19:15"
@@ -205,10 +205,10 @@
       "slug": "masjid-irshad",
       "jamah": {
         "fajr": "06:45",
-        "zuhr": "12:30",
+        "zuhr": "13:00",
         "asr": "14:15",
         "magrib": "15:54",
-        "isha": "19:15"
+        "isha": "18:00"
       }
     },
     {
@@ -216,7 +216,7 @@
       "slug": "masjid-suffa-tul-islam",
       "jamah": {
         "fajr": "07:00",
-        "zuhr": "12:30",
+        "zuhr": "13:00",
         "asr": "14:45",
         "magrib": "15:54",
         "isha": "18:30"
@@ -227,7 +227,7 @@
       "slug": "masjid-e-ali",
       "jamah": {
         "fajr": "06:30",
-        "zuhr": "12:10",
+        "zuhr": "11:57",
         "asr": "",
         "magrib": "18:00",
         "isha": ""
@@ -259,8 +259,8 @@
       "name": "Yusuf Hall",
       "slug": "yusuf-hall",
       "jamah": {
-        "fajr": "07:00",
-        "zuhr": "12:20",
+        "fajr": "07:15",
+        "zuhr": "12:45",
         "asr": "14:30",
         "magrib": "15:54",
         "isha": "19:30"
@@ -285,12 +285,12 @@
         "zuhr": "13:15",
         "asr": "14:45",
         "magrib": "15:56",
-        "isha": "19:40"
+        "isha": "18:00"
       }
     }
   ],
   "tomorrow": {
-    "date": "12-12-2026",
+    "date": "13-12-2026",
     "mosques": [
       {
         "name": "Al Hira Centre",
@@ -305,7 +305,7 @@
       {
         "name": "Bait Ul Abrar Jamia Masjid",
         "slug": "bait-ul-abrar-jamia-masjid",
-        "fajr": "07:00"
+        "fajr": "07:15"
       },
       {
         "name": "Bury Park Jamia Masjid",
