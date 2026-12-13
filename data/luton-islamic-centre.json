@@ -2,8 +2,8 @@
   "mosqueName": "Luton Islamic Centre",
   "timings": [
     {
-      "day": "Saturday",
-      "date": "12-12-2026",
+      "day": "Sunday",
+      "date": "13-12-2026",
       "fajr": "06:34",
       "zuhr": "12:13",
       "asr": "13:53",
@@ -19,16 +19,16 @@
       }
     },
     {
-      "day": "Sunday",
-      "date": "13-12-2026",
-      "fajr": "06:50",
+      "day": "Monday",
+      "date": "14-12-2026",
+      "fajr": "06:51",
       "zuhr": "12:19",
       "asr": "13:50",
       "magrib": "15:59",
       "isha": "17:21",
-      "sunrise": "08:01",
+      "sunrise": "08:02",
       "begins": {
-        "fajr": "06:35",
+        "fajr": "06:36",
         "zuhr": "12:04",
         "asr": "13:35",
         "magrib": "15:53",
@@ -36,6 +36,6 @@
       }
     }
   ],
-  "lastChecked": "2026-12-12T17:59:45.316Z",
+  "lastChecked": "2026-12-13T13:16:35.257Z",
   "isStale": false
 }

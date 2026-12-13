@@ -1,6 +1,6 @@
 {
-  "date": "12-12-2026",
-  "lastUpdated": "2026-12-12T18:02:06.237Z",
+  "date": "13-12-2026",
+  "lastUpdated": "2026-12-13T13:16:37.874Z",
   "mosques": [
     {
       "name": "Al Hira Centre",
@@ -28,7 +28,7 @@
       "name": "Bait Ul Abrar Jamia Masjid",
       "slug": "bait-ul-abrar-jamia-masjid",
       "jamah": {
-        "fajr": "07:00",
+        "fajr": "07:15",
         "zuhr": "13:00",
         "asr": "15:00",
         "magrib": "15:56",
@@ -116,9 +116,9 @@
       "name": "Jamia Islamia Ghousia Trust",
       "slug": "jamia-islamia-ghousia-trust",
       "jamah": {
-        "fajr": "06:30",
+        "fajr": "06:45",
         "zuhr": "13:00",
-        "asr": "15:00",
+        "asr": "14:30",
         "magrib": "15:54",
         "isha": "18:30"
       }
@@ -227,7 +227,7 @@
       "slug": "masjid-e-ali",
       "jamah": {
         "fajr": "06:30",
-        "zuhr": "11:57",
+        "zuhr": "11:58",
         "asr": "",
         "magrib": "18:00",
         "isha": ""
@@ -274,7 +274,7 @@
         "zuhr": "13:15",
         "asr": "14:45",
         "magrib": "15:56",
-        "isha": "20:00"
+        "isha": "18:45"
       }
     },
     {
@@ -290,7 +290,7 @@
     }
   ],
   "tomorrow": {
-    "date": "13-12-2026",
+    "date": "14-12-2026",
     "mosques": [
       {
         "name": "Al Hira Centre",
@@ -345,7 +345,7 @@
       {
         "name": "Jamia Islamia Ghousia Trust",
         "slug": "jamia-islamia-ghousia-trust",
-        "fajr": "06:30"
+        "fajr": "07:00"
       },
       {
         "name": "Kokni Masjid",
@@ -360,7 +360,7 @@
       {
         "name": "Luton Islamic Centre",
         "slug": "luton-islamic-centre",
-        "fajr": "06:50"
+        "fajr": "06:51"
       },
       {
         "name": "Madinah Masjid",
@@ -390,7 +390,7 @@
       {
         "name": "Masjid Suffa-Tul-Islam",
         "slug": "masjid-suffa-tul-islam",
-        "fajr": "07:00"
+        "fajr": "07:15"
       },
       {
         "name": "Masjid-e-Ali",

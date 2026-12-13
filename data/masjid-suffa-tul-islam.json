@@ -2,15 +2,6 @@
   "mosqueName": "Masjid Suffa-Tul-Islam",
   "timings": [
     {
-      "day": "Saturday",
-      "date": "12-12-2026",
-      "fajr": "07:00",
-      "zuhr": "13:00",
-      "asr": "14:45",
-      "magrib": "15:54",
-      "isha": "18:30"
-    },
-    {
       "day": "Sunday",
       "date": "13-12-2026",
       "fajr": "07:00",
@@ -182,6 +173,6 @@
       "isha": "18:30"
     }
   ],
-  "lastChecked": "2026-12-12T17:59:38.396Z",
+  "lastChecked": "2026-12-13T13:16:26.411Z",
   "isStale": false
 }
