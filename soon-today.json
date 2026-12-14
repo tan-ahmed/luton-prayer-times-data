@@ -1,6 +1,6 @@
 {
-  "date": "13-12-2026",
-  "lastUpdated": "2026-12-13T17:26:15.973Z",
+  "date": "14-12-2026",
+  "lastUpdated": "2026-12-14T13:55:39.292Z",
   "mosques": [
     {
       "name": "Al Hira Centre",
@@ -116,7 +116,7 @@
       "name": "Jamia Islamia Ghousia Trust",
       "slug": "jamia-islamia-ghousia-trust",
       "jamah": {
-        "fajr": "06:45",
+        "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "14:30",
         "magrib": "15:54",
@@ -194,7 +194,7 @@
       "slug": "masjid-bilal",
       "jamah": {
         "fajr": "07:15",
-        "zuhr": "13:15",
+        "zuhr": "13:00",
         "asr": "14:45",
         "magrib": "15:56",
         "isha": "19:15"
@@ -208,14 +208,14 @@
         "zuhr": "13:00",
         "asr": "14:15",
         "magrib": "15:54",
-        "isha": "18:00"
+        "isha": "19:15"
       }
     },
     {
       "name": "Masjid Suffa-Tul-Islam",
       "slug": "masjid-suffa-tul-islam",
       "jamah": {
-        "fajr": "07:00",
+        "fajr": "07:15",
         "zuhr": "13:00",
         "asr": "14:45",
         "magrib": "15:54",
@@ -285,12 +285,12 @@
         "zuhr": "13:15",
         "asr": "14:45",
         "magrib": "15:56",
-        "isha": "18:00"
+        "isha": "19:40"
       }
     }
   ],
   "tomorrow": {
-    "date": "14-12-2026",
+    "date": "15-12-2026",
     "mosques": [
       {
         "name": "Al Hira Centre",
@@ -325,7 +325,7 @@
       {
         "name": "Farley Hill Masjid",
         "slug": "farley-hill-masjid",
-        "fajr": "07:15"
+        "fajr": "07:30"
       },
       {
         "name": "Hockwell Ring Masjid",
@@ -360,7 +360,7 @@
       {
         "name": "Luton Islamic Centre",
         "slug": "luton-islamic-centre",
-        "fajr": "06:51"
+        "fajr": "06:52"
       },
       {
         "name": "Madinah Masjid",
