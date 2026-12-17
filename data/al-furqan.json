@@ -1,41 +1,142 @@
 {
-  "mosqueName": "Al Furqan",
+  "mosqueName": "Al Furkhan",
   "timings": [
     {
-      "day": "Sunday",
-      "date": "06-12-2026",
+      "day": "Thursday",
+      "date": "17-12-2026",
       "fajr": "06:45",
       "zuhr": "12:45",
       "asr": "14:15",
-      "magrib": "15:57",
-      "isha": "20:00",
-      "sunrise": "07:53",
-      "begins": {
-        "fajr": "06:12",
-        "zuhr": "11:57",
-        "asr": "13:35",
-        "magrib": "15:55",
-        "isha": "17:30"
-      }
+      "magrib": "15:54",
+      "isha": "20:00"
+    },
+    {
+      "day": "Friday",
+      "date": "18-12-2026",
+      "fajr": "07:00",
+      "zuhr": "13:15",
+      "asr": "14:15",
+      "magrib": "15:54",
+      "isha": "20:00"
+    },
+    {
+      "day": "Saturday",
+      "date": "19-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "15:55",
+      "isha": "20:00"
+    },
+    {
+      "day": "Sunday",
+      "date": "20-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "15:55",
+      "isha": "20:00"
     },
     {
       "day": "Monday",
-      "date": "07-12-2026",
-      "fajr": "06:45",
+      "date": "21-12-2026",
+      "fajr": "07:00",
       "zuhr": "12:45",
       "asr": "14:15",
       "magrib": "15:56",
-      "isha": "20:00",
-      "sunrise": "07:54",
-      "begins": {
-        "fajr": "06:13",
-        "zuhr": "11:58",
-        "asr": "13:35",
-        "magrib": "15:54",
-        "isha": "17:30"
-      }
+      "isha": "20:00"
+    },
+    {
+      "day": "Tuesday",
+      "date": "22-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "15:56",
+      "isha": "20:00"
+    },
+    {
+      "day": "Wednesday",
+      "date": "23-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "15:57",
+      "isha": "20:00"
+    },
+    {
+      "day": "Thursday",
+      "date": "24-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "15:57",
+      "isha": "20:00"
+    },
+    {
+      "day": "Friday",
+      "date": "25-12-2026",
+      "fajr": "07:00",
+      "zuhr": "13:15",
+      "asr": "14:15",
+      "magrib": "15:58",
+      "isha": "20:00"
+    },
+    {
+      "day": "Saturday",
+      "date": "26-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "15:59",
+      "isha": "20:00"
+    },
+    {
+      "day": "Sunday",
+      "date": "27-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "15:59",
+      "isha": "20:00"
+    },
+    {
+      "day": "Monday",
+      "date": "28-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "16:00",
+      "isha": "20:00"
+    },
+    {
+      "day": "Tuesday",
+      "date": "29-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "16:01",
+      "isha": "20:00"
+    },
+    {
+      "day": "Wednesday",
+      "date": "30-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "16:02",
+      "isha": "20:00"
+    },
+    {
+      "day": "Thursday",
+      "date": "31-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:15",
+      "magrib": "16:03",
+      "isha": "20:00"
     }
   ],
-  "lastChecked": "2026-12-07T13:05:35.894Z",
+  "lastChecked": "2026-12-17T06:34:10.442Z",
   "isStale": false
 }

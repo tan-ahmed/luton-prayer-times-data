@@ -1,7 +1,18 @@
 {
   "date": "17-12-2026",
-  "lastUpdated": "2026-12-17T05:42:52.642Z",
+  "lastUpdated": "2026-12-17T06:34:32.619Z",
   "mosques": [
+    {
+      "name": "Al Furkhan",
+      "slug": "al-furqan",
+      "jamah": {
+        "fajr": "06:45",
+        "zuhr": "12:45",
+        "asr": "14:15",
+        "magrib": "15:54",
+        "isha": "20:00"
+      }
+    },
     {
       "name": "Al Hira Centre",
       "slug": "al-hira-centre",
@@ -143,6 +154,17 @@
         "asr": "14:45",
         "magrib": "15:56",
         "isha": "19:30"
+      }
+    },
+    {
+      "name": "Luton Central Masjid",
+      "slug": "luton-central-masjid",
+      "jamah": {
+        "fajr": "06:45",
+        "zuhr": "13:00",
+        "asr": "14:45",
+        "magrib": "15:54",
+        "isha": "18:45"
       }
     },
     {
@@ -293,6 +315,11 @@
     "date": "18-12-2026",
     "mosques": [
       {
+        "name": "Al Furkhan",
+        "slug": "al-furqan",
+        "fajr": "07:00"
+      },
+      {
         "name": "Al Hira Centre",
         "slug": "al-hira-centre",
         "fajr": "07:00"
@@ -356,6 +383,11 @@
         "name": "Leagrave Hall Masjid",
         "slug": "leagrave-hall-masjid",
         "fajr": "07:00"
+      },
+      {
+        "name": "Luton Central Masjid",
+        "slug": "luton-central-masjid",
+        "fajr": "06:45"
       },
       {
         "name": "Luton Islamic Centre",
