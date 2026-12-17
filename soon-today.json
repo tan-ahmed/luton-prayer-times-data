@@ -1,6 +1,6 @@
 {
-  "date": "16-12-2026",
-  "lastUpdated": "2026-12-16T14:12:18.369Z",
+  "date": "17-12-2026",
+  "lastUpdated": "2026-12-17T05:42:52.642Z",
   "mosques": [
     {
       "name": "Al Hira Centre",
@@ -8,7 +8,7 @@
       "jamah": {
         "fajr": "07:00",
         "zuhr": "12:45",
-        "asr": "14:45",
+        "asr": "14:30",
         "magrib": "15:54",
         "isha": "18:45"
       }
@@ -64,7 +64,7 @@
         "fajr": "07:00",
         "zuhr": "13:35",
         "asr": "14:45",
-        "magrib": "15:57",
+        "magrib": "15:58",
         "isha": "19:50"
       }
     },
@@ -141,7 +141,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:55",
+        "magrib": "15:56",
         "isha": "19:30"
       }
     },
@@ -185,7 +185,7 @@
         "fajr": "06:40",
         "zuhr": "12:30",
         "asr": "14:15",
-        "magrib": "15:59",
+        "magrib": "16:00",
         "isha": "20:00"
       }
     },
@@ -227,7 +227,7 @@
       "slug": "masjid-e-ali",
       "jamah": {
         "fajr": "06:30",
-        "zuhr": "11:59",
+        "zuhr": "12:00",
         "asr": "",
         "magrib": "18:00",
         "isha": ""
@@ -290,7 +290,7 @@
     }
   ],
   "tomorrow": {
-    "date": "17-12-2026",
+    "date": "18-12-2026",
     "mosques": [
       {
         "name": "Al Hira Centre",
@@ -360,7 +360,7 @@
       {
         "name": "Luton Islamic Centre",
         "slug": "luton-islamic-centre",
-        "fajr": "06:53"
+        "fajr": "06:54"
       },
       {
         "name": "Madinah Masjid",
@@ -370,12 +370,12 @@
       {
         "name": "Masjid Al-Huda",
         "slug": "masjid-al-huda",
-        "fajr": "06:45"
+        "fajr": "07:00"
       },
       {
         "name": "Masjid As-Sunnah",
         "slug": "masjid-as-sunnah",
-        "fajr": "06:40"
+        "fajr": "06:45"
       },
       {
         "name": "Masjid Bilal",

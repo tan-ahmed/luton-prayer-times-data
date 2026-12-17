@@ -2,23 +2,6 @@
   "mosqueName": "Jamia Islamia Ghousia Trust",
   "timings": [
     {
-      "day": "Wednesday",
-      "date": "16-12-2026",
-      "fajr": "07:00",
-      "zuhr": "13:00",
-      "asr": "14:30",
-      "magrib": "15:54",
-      "isha": "18:30",
-      "sunrise": "08:03",
-      "begins": {
-        "fajr": "06:22",
-        "zuhr": "12:02",
-        "asr": "14:05",
-        "magrib": "15:54",
-        "isha": "17:32"
-      }
-    },
-    {
       "day": "Thursday",
       "date": "17-12-2026",
       "fajr": "07:00",
@@ -119,8 +102,25 @@
         "magrib": "15:56",
         "isha": "17:35"
       }
+    },
+    {
+      "day": "Wednesday",
+      "date": "23-12-2026",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "14:30",
+      "magrib": "15:57",
+      "isha": "18:30",
+      "sunrise": "08:08",
+      "begins": {
+        "fajr": "06:26",
+        "zuhr": "12:06",
+        "asr": "14:07",
+        "magrib": "15:57",
+        "isha": "17:35"
+      }
     }
   ],
-  "lastChecked": "2026-12-16T14:11:58.341Z",
+  "lastChecked": "2026-12-17T05:42:30.212Z",
   "isStale": false
 }
