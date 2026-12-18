@@ -2,15 +2,6 @@
   "mosqueName": "Al Furkhan",
   "timings": [
     {
-      "day": "Thursday",
-      "date": "17-12-2026",
-      "fajr": "06:45",
-      "zuhr": "12:45",
-      "asr": "14:15",
-      "magrib": "15:54",
-      "isha": "20:00"
-    },
-    {
       "day": "Friday",
       "date": "18-12-2026",
       "fajr": "07:00",
@@ -137,6 +128,6 @@
       "isha": "20:00"
     }
   ],
-  "lastChecked": "2026-12-17T09:37:46.501Z",
+  "lastChecked": "2026-12-18T05:09:24.120Z",
   "isStale": false
 }
