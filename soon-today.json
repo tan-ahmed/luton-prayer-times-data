@@ -1,15 +1,15 @@
 {
   "date": "18-12-2026",
-  "lastUpdated": "2026-12-18T09:25:33.185Z",
+  "lastUpdated": "2026-12-18T23:26:48.610Z",
   "mosques": [
     {
-      "name": "Al Furkhan",
+      "name": "Al Furqan",
       "slug": "al-furqan",
       "jamah": {
         "fajr": "07:00",
         "zuhr": "13:15",
         "asr": "14:15",
-        "magrib": "15:54",
+        "magrib": "15:56",
         "isha": "20:00"
       }
     },
@@ -163,7 +163,7 @@
         "fajr": "06:45",
         "zuhr": "12:30",
         "asr": "14:45",
-        "magrib": "15:54",
+        "magrib": "15:55",
         "isha": "18:45"
       }
     },
@@ -240,7 +240,7 @@
         "fajr": "07:15",
         "zuhr": "12:30",
         "asr": "14:45",
-        "magrib": "15:54",
+        "magrib": "15:55",
         "isha": "18:30"
       }
     },
@@ -315,7 +315,7 @@
     "date": "19-12-2026",
     "mosques": [
       {
-        "name": "Al Furkhan",
+        "name": "Al Furqan",
         "slug": "al-furqan",
         "fajr": "07:00"
       },
@@ -387,7 +387,7 @@
       {
         "name": "Luton Central Masjid",
         "slug": "luton-central-masjid",
-        "fajr": "06:45"
+        "fajr": "07:15"
       },
       {
         "name": "Luton Islamic Centre",
