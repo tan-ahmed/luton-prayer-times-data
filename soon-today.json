@@ -1,6 +1,6 @@
 {
-  "date": "19-12-2026",
-  "lastUpdated": "2026-12-19T09:03:42.690Z",
+  "date": "20-12-2026",
+  "lastUpdated": "2026-12-20T04:50:53.902Z",
   "mosques": [
     {
       "name": "Al Furqan",
@@ -20,7 +20,7 @@
         "fajr": "07:00",
         "zuhr": "12:45",
         "asr": "14:45",
-        "magrib": "15:55",
+        "magrib": "15:56",
         "isha": "18:45"
       }
     },
@@ -105,7 +105,7 @@
       "name": "Jalalabad Jamia Masjid",
       "slug": "jalalabad-jamia-masjid",
       "jamah": {
-        "fajr": "07:00",
+        "fajr": "07:15",
         "zuhr": "13:00",
         "asr": "15:00",
         "magrib": "15:57",
@@ -141,7 +141,7 @@
         "fajr": "07:00",
         "zuhr": "12:30",
         "asr": "14:30",
-        "magrib": "15:54",
+        "magrib": "15:55",
         "isha": "18:30"
       }
     },
@@ -152,7 +152,7 @@
         "fajr": "07:00",
         "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:56",
+        "magrib": "15:57",
         "isha": "19:30"
       }
     },
@@ -194,9 +194,9 @@
       "slug": "masjid-al-huda",
       "jamah": {
         "fajr": "07:00",
-        "zuhr": "12:45",
+        "zuhr": "12:30",
         "asr": "14:00",
-        "magrib": "15:54",
+        "magrib": "16:00",
         "isha": "19:00"
       }
     },
@@ -230,7 +230,7 @@
         "zuhr": "13:00",
         "asr": "14:15",
         "magrib": "15:55",
-        "isha": "18:15"
+        "isha": "18:00"
       }
     },
     {
@@ -296,7 +296,7 @@
         "zuhr": "13:15",
         "asr": "14:45",
         "magrib": "15:57",
-        "isha": "20:00"
+        "isha": "18:45"
       }
     },
     {
@@ -312,7 +312,7 @@
     }
   ],
   "tomorrow": {
-    "date": "20-12-2026",
+    "date": "21-12-2026",
     "mosques": [
       {
         "name": "Al Furqan",
@@ -387,12 +387,12 @@
       {
         "name": "Luton Central Masjid",
         "slug": "luton-central-masjid",
-        "fajr": "07:15"
+        "fajr": "06:45"
       },
       {
         "name": "Luton Islamic Centre",
         "slug": "luton-islamic-centre",
-        "fajr": "06:55"
+        "fajr": "06:56"
       },
       {
         "name": "Madinah Masjid",
@@ -417,7 +417,7 @@
       {
         "name": "Masjid Irshad",
         "slug": "masjid-irshad",
-        "fajr": "06:45"
+        "fajr": "07:00"
       },
       {
         "name": "Masjid Suffa-Tul-Islam",
