@@ -1,15 +1,15 @@
 {
   "date": "21-12-2026",
-  "lastUpdated": "2026-12-21T07:48:19.506Z",
+  "lastUpdated": "2026-12-21T10:24:27.658Z",
   "mosques": [
     {
-      "name": "Al Furqan",
+      "name": "Al Furkhan",
       "slug": "al-furqan",
       "jamah": {
         "fajr": "07:00",
         "zuhr": "12:45",
         "asr": "14:15",
-        "magrib": "15:58",
+        "magrib": "15:56",
         "isha": "20:00"
       }
     },
@@ -315,7 +315,7 @@
     "date": "22-12-2026",
     "mosques": [
       {
-        "name": "Al Furqan",
+        "name": "Al Furkhan",
         "slug": "al-furqan",
         "fajr": "07:00"
       },
