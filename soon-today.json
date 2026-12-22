@@ -1,6 +1,6 @@
 {
   "date": "22-12-2026",
-  "lastUpdated": "2026-12-22T10:01:13.649Z",
+  "lastUpdated": "2026-12-22T23:50:37.711Z",
   "mosques": [
     {
       "name": "Al Furqan",
@@ -86,7 +86,7 @@
         "fajr": "07:30",
         "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:56",
+        "magrib": "15:58",
         "isha": "19:00"
       }
     },
@@ -119,8 +119,8 @@
         "fajr": "06:45",
         "zuhr": "13:00",
         "asr": "14:45",
-        "magrib": "15:56",
-        "isha": "18:45"
+        "magrib": "15:55",
+        "isha": "19:00"
       }
     },
     {
@@ -204,11 +204,11 @@
       "name": "Masjid As-Sunnah",
       "slug": "masjid-as-sunnah",
       "jamah": {
-        "fajr": "06:45",
-        "zuhr": "12:30",
-        "asr": "14:15",
-        "magrib": "16:02",
-        "isha": "20:00"
+        "fajr": "07:20",
+        "zuhr": "13:00",
+        "asr": "14:45",
+        "magrib": "15:58",
+        "isha": "19:00"
       }
     },
     {
@@ -245,17 +245,6 @@
       }
     },
     {
-      "name": "Masjid-e-Ali",
-      "slug": "masjid-e-ali",
-      "jamah": {
-        "fajr": "06:30",
-        "zuhr": "12:02",
-        "asr": "",
-        "magrib": "18:00",
-        "isha": ""
-      }
-    },
-    {
       "name": "Masjid-e-Noor",
       "slug": "masjid-e-noor",
       "jamah": {
@@ -274,17 +263,6 @@
         "zuhr": "13:00",
         "asr": "14:45",
         "magrib": "15:59",
-        "isha": "19:30"
-      }
-    },
-    {
-      "name": "Yusuf Hall",
-      "slug": "yusuf-hall",
-      "jamah": {
-        "fajr": "07:30",
-        "zuhr": "12:45",
-        "asr": "14:30",
-        "magrib": "15:56",
         "isha": "19:30"
       }
     },
@@ -407,7 +385,7 @@
       {
         "name": "Masjid As-Sunnah",
         "slug": "masjid-as-sunnah",
-        "fajr": "06:45"
+        "fajr": "07:20"
       },
       {
         "name": "Masjid Bilal",
