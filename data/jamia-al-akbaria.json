@@ -2,15 +2,6 @@
   "mosqueName": "Jamia Al-Akbaria",
   "timings": [
     {
-      "day": "Monday",
-      "date": "21-12-2026",
-      "fajr": "06:45",
-      "zuhr": "13:00",
-      "asr": "14:45",
-      "magrib": "15:56",
-      "isha": "18:45"
-    },
-    {
       "day": "Tuesday",
       "date": "22-12-2026",
       "fajr": "06:45",
@@ -101,6 +92,6 @@
       "isha": "18:45"
     }
   ],
-  "lastChecked": "2026-12-21T10:24:15.925Z",
+  "lastChecked": "2026-12-22T06:37:31.516Z",
   "isStale": false
 }
