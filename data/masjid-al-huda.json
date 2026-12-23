@@ -2,8 +2,8 @@
   "mosqueName": "Masjid Al-Huda",
   "timings": [
     {
-      "day": "Tuesday",
-      "date": "22-12-2026",
+      "day": "Wednesday",
+      "date": "23-12-2026",
       "fajr": "07:00",
       "zuhr": "12:30",
       "asr": "14:00",
@@ -11,21 +11,12 @@
       "isha": "19:00",
       "sunrise": "08:07",
       "begins": {
-        "fajr": "06:25",
+        "fajr": "06:26",
         "zuhr": "12:05",
-        "asr": "13:37",
+        "asr": "13:38",
         "magrib": "15:56",
-        "isha": "17:33"
+        "isha": "17:34"
       }
-    },
-    {
-      "day": "Wednesday",
-      "date": "23-12-2026",
-      "fajr": "07:00",
-      "zuhr": "12:30",
-      "asr": "14:00",
-      "magrib": "16:01",
-      "isha": "19:00"
     },
     {
       "day": "Thursday",
@@ -71,8 +62,17 @@
       "asr": "14:00",
       "magrib": "16:04",
       "isha": "19:00"
+    },
+    {
+      "day": "Tuesday",
+      "date": "29-12-2026",
+      "fajr": "07:00",
+      "zuhr": "12:45",
+      "asr": "14:00",
+      "magrib": "16:05",
+      "isha": "19:00"
     }
   ],
-  "lastChecked": "2026-12-22T23:50:28.580Z",
+  "lastChecked": "2026-12-23T05:52:21.934Z",
   "isStale": false
 }
