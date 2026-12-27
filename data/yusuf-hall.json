@@ -2,15 +2,6 @@
   "mosqueName": "Yusuf Hall",
   "timings": [
     {
-      "day": "Saturday",
-      "date": "26-12-2026",
-      "fajr": "07:30",
-      "zuhr": "12:45",
-      "asr": "14:30",
-      "magrib": "15:59",
-      "isha": "19:30"
-    },
-    {
       "day": "Sunday",
       "date": "27-12-2026",
       "fajr": "07:30",
@@ -56,6 +47,6 @@
       "isha": "19:30"
     }
   ],
-  "lastChecked": "2026-12-26T09:45:07.843Z",
+  "lastChecked": "2026-12-27T05:33:59.208Z",
   "isStale": false
 }
