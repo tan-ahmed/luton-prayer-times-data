@@ -16,6 +16,11 @@
         "asr": "14:14",
         "magrib": "16:01",
         "isha": "18:04"
+      },
+      "hijri": {
+        "day": "19",
+        "month": "Rajab",
+        "year": "1448"
       }
     },
     {
@@ -33,9 +38,14 @@
         "asr": "14:15",
         "magrib": "16:02",
         "isha": "18:04"
+      },
+      "hijri": {
+        "day": "20",
+        "month": "Rajab",
+        "year": "1448"
       }
     }
   ],
-  "lastChecked": "2026-12-28T11:11:54.967Z",
+  "lastChecked": "2026-12-28T21:40:12.321Z",
   "isStale": false
 }

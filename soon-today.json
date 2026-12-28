@@ -1,6 +1,6 @@
 {
   "date": "28-12-2026",
-  "lastUpdated": "2026-12-28T11:12:16.531Z",
+  "lastUpdated": "2026-12-28T21:40:25.222Z",
   "mosques": [
     {
       "name": "Al Furqan",
@@ -171,11 +171,11 @@
       "name": "Luton Islamic Centre",
       "slug": "luton-islamic-centre",
       "jamah": {
-        "fajr": "06:34",
-        "zuhr": "12:13",
-        "asr": "13:53",
+        "fajr": "06:59",
+        "zuhr": "12:26",
+        "asr": "13:56",
         "magrib": "16:05",
-        "isha": "17:24"
+        "isha": "17:28"
       }
     },
     {

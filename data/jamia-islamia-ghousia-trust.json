@@ -16,6 +16,11 @@
         "asr": "14:44",
         "magrib": "16:00",
         "isha": "17:38"
+      },
+      "hijri": {
+        "day": "19",
+        "month": "Rajab",
+        "year": "1448"
       }
     },
     {
@@ -33,6 +38,11 @@
         "asr": "14:44",
         "magrib": "16:01",
         "isha": "17:38"
+      },
+      "hijri": {
+        "day": "20",
+        "month": "Rajab",
+        "year": "1448"
       }
     },
     {
@@ -50,6 +60,11 @@
         "asr": "14:43",
         "magrib": "16:02",
         "isha": "17:39"
+      },
+      "hijri": {
+        "day": "21",
+        "month": "Rajab",
+        "year": "1448"
       }
     },
     {
@@ -67,9 +82,14 @@
         "asr": "14:14",
         "magrib": "16:03",
         "isha": "17:40"
+      },
+      "hijri": {
+        "day": "22",
+        "month": "Rajab",
+        "year": "1448"
       }
     }
   ],
-  "lastChecked": "2026-12-28T11:11:54.817Z",
+  "lastChecked": "2026-12-28T21:40:11.778Z",
   "isStale": false
 }
