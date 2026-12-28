@@ -161,7 +161,6 @@ Use this when deciding whether to fall back to another calendar (e.g. Aladhan) f
 | `masjid-as-sunnah` | Masjid As-Sunnah | Has `wpUrl` (would support begins) but scrape currently invalid/stale — file still jamah-only |
 | `masjid-e-ali` | Masjid-e-Ali | Website scraper (jamah only) |
 | `yusuf-hall` | Yusuf Hall | InspireFM only (jamah only) |
-| `turkish-community-assoc` | Turkish Community Assoc | InspireFM only (jamah only) |
 | `luton-islamic-centre` | Luton Islamic Centre | Mawaqit (jamah only so far) |
 | `lewsey-community-centre` | Lewsey Community Centre | No timings (`hasData: false`) |
 
