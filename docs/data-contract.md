@@ -161,12 +161,17 @@ Use this when deciding whether to fall back to another calendar (e.g. Aladhan) f
 | `luton-central-masjid` | Luton Central Masjid | Falls through to InspireFM; `masjidBoxApi` is a page URL, not the JSON API |
 | `masjid-al-huda` | Masjid Al-Huda | InspireFM only (jamah only) |
 | `masjid-as-sunnah` | Masjid As-Sunnah | Has `wpUrl` (would support begins) but scrape currently invalid/stale — file still jamah-only |
-| `masjid-e-ali` | Masjid-e-Ali | Website scraper (jamah only) |
 | `yusuf-hall` | Yusuf Hall | InspireFM only (jamah only) |
 | `luton-islamic-centre` | Luton Islamic Centre | Mawaqit (jamah only so far) |
 | `lewsey-community-centre` | Lewsey Community Centre | No timings (`hasData: false`) |
 
 Re-check after refreshes: a mosque gains `begins` once its successful source is one of `wpUrl` / `supabaseUrl` / working `masjidBoxApi` / AirMyPrayer (Faizan).
+
+---
+
+## Masjid-e-Ali: three sittings
+
+`masjid-e-ali` prays Zuhr with Asr (Dhurain) and Maghrib with Isha (Maghrabain). In its file, `zuhr` is Dhurain, `magrib` is Maghrabain, and `asr` / `isha` are always `""` and missing from `begins`. Show three prayers, and don't fill the gaps from another calendar: its times are not calculated the same way. It also has `seher` (when to stop eating before a fast) and `sunset` (when Dhurain ends; Maghrabain starts a little later). Its `hijri` is the mosque's own and may have no `year`.
 
 ---
 
@@ -193,7 +198,8 @@ export interface HijriDate {
   day: string;
   /** English month name, e.g. "Rajab" */
   month: string;
-  year: string;
+  /** Missing for Masjid-e-Ali on most days */
+  year?: string;
 }
 
 export interface PrayerTiming {
@@ -207,6 +213,9 @@ export interface PrayerTiming {
   magrib: string;
   isha: string;
   sunrise?: string;
+  /** Masjid-e-Ali only */
+  sunset?: string;
+  seher?: string;
   begins?: PrayerBeginsTiming;
   hijri?: HijriDate;
 }
