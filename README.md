@@ -16,8 +16,7 @@ https://raw.githubusercontent.com/tan-ahmed/luton-prayer-times-data/main
 |------|-------------|
 | `mosque-index.json` | Mosque list + `hasData` |
 | `soon-today.json` | Today's jamah only for every mosque that has today's date (Soon tab) |
-| `hijri.json` | Hijri date for each day, last month to two months ahead |
-| `data/<slug>.json` | Jamah times; optional `begins` + `sunrise` when the source provides them |
+| `data/<slug>.json` | Jamah times; optional `begins` + `sunrise` when the source provides them, and Hijri dates for this month's days |
 
 **Types, field meanings, example fetch code, and begins coverage:** see [`docs/data-contract.md`](docs/data-contract.md).
 

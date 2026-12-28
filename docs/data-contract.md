@@ -14,7 +14,6 @@ Consumers typically set that as `MOSQUE_DATA_BASE_URL` and fetch:
 |------|---------|
 | `/mosque-index.json` | List of mosques + whether each has timings |
 | `/soon-today.json` | Today's jamah for every mosque (Soon tab; one request) |
-| `/hijri.json` | Hijri date for each day |
 | `/data/<slug>.json` | Per-mosque prayer times for the current scrape |
 
 Source of truth for TypeScript shapes: [`src/types.ts`](https://github.com/tan-ahmed/luton-prayer-times-scraper/blob/main/src/types.ts) in the scraper repo.
@@ -89,23 +88,6 @@ Notes:
 
 ---
 
-## `hijri.json`
-
-Hijri dates from Aladhan, so clients don't have to call it. Covers last month to two months ahead, refreshed on each run.
-
-```json
-{
-  "lastUpdated": "2026-12-28T21:30:00.000Z",
-  "days": {
-    "28-12-2026": { "day": "19", "month": "Rajab", "year": "1448" }
-  }
-}
-```
-
-`days` is keyed by `DD-MM-YYYY`. A date outside the range is missing, not empty.
-
----
-
 ## `data/<slug>.json`
 
 ```json
@@ -129,7 +111,8 @@ Hijri dates from Aladhan, so clients don't have to call it. Covers last month to
         "isha": "21:00",
         "asrMithl1": "17:20",
         "asrMithl2": "17:55"
-      }
+      },
+      "hijri": { "day": "13", "month": "Shawwāl", "year": "1447" }
     }
   ],
   "lastChecked": "2026-04-29T14:56:55.601Z",
@@ -147,6 +130,7 @@ Hijri dates from Aladhan, so clients don't have to call it. Covers last month to
 | `begins` | Optional start-of-prayer window times (same keys + optional Asr mithls) |
 | `begins.asr` | Default Asr begin: mithl 2 when the source provides both (Hanafi) |
 | `begins.asrMithl1` / `begins.asrMithl2` | Present when the source distinguishes Asr opinions (WordPress / Supabase) |
+| `hijri` | Optional Hijri date for the day, from Aladhan (added after the scrape, this month's days only) |
 | `lastChecked` / `isStale` / `staleReason` | Optional scrape metadata |
 
 `begins` / `sunrise` are **omitted** (not empty strings) when the upstream source does not provide them. Always treat them as optional.
@@ -205,6 +189,13 @@ export interface PrayerBeginsTiming {
   asrMithl2?: string;
 }
 
+export interface HijriDate {
+  day: string;
+  /** English month name, e.g. "Rajab" */
+  month: string;
+  year: string;
+}
+
 export interface PrayerTiming {
   day: string;
   /** DD-MM-YYYY */
@@ -217,6 +208,7 @@ export interface PrayerTiming {
   isha: string;
   sunrise?: string;
   begins?: PrayerBeginsTiming;
+  hijri?: HijriDate;
 }
 
 export interface MosqueData {
