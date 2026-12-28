@@ -171,7 +171,7 @@ Re-check after refreshes: a mosque gains `begins` once its successful source is 
 
 ## Masjid-e-Ali: three sittings
 
-`masjid-e-ali` prays Zuhr with Asr (Dhurain) and Maghrib with Isha (Maghrabain). In its file, `zuhr` is Dhurain, `magrib` is Maghrabain, and `asr` / `isha` are always `""` and missing from `begins`. Show three prayers, and don't fill the gaps from another calendar: its times are not calculated the same way. It also has `seher` (when to stop eating before a fast) and `sunset` (when Dhurain ends; Maghrabain starts a little later). Its `hijri` is the mosque's own and may have no `year`.
+`masjid-e-ali` prays Zuhr with Asr (Dhurain) and Maghrib with Isha (Maghrabain). In its file, `zuhr` is Dhurain, `magrib` is Maghrabain, and `asr` / `isha` are always `""` and missing from `begins`. Show three prayers, and don't fill the gaps from another calendar: its times are not calculated the same way. Its `hijri` is the mosque's own and may have no `year`.
 
 ---
 
@@ -213,9 +213,6 @@ export interface PrayerTiming {
   magrib: string;
   isha: string;
   sunrise?: string;
-  /** Masjid-e-Ali only */
-  sunset?: string;
-  seher?: string;
   begins?: PrayerBeginsTiming;
   hijri?: HijriDate;
 }
