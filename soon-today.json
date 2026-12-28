@@ -1,6 +1,6 @@
 {
   "date": "28-12-2026",
-  "lastUpdated": "2026-12-28T21:40:25.222Z",
+  "lastUpdated": "2026-12-28T23:09:26.591Z",
   "mosques": [
     {
       "name": "Al Furqan",
@@ -249,7 +249,7 @@
       "slug": "masjid-e-ali",
       "jamah": {
         "fajr": "06:30",
-        "zuhr": "12:05",
+        "zuhr": "12:30",
         "asr": "",
         "magrib": "18:00",
         "isha": ""
@@ -274,17 +274,6 @@
         "zuhr": "13:00",
         "asr": "14:45",
         "magrib": "16:04",
-        "isha": "19:30"
-      }
-    },
-    {
-      "name": "Yusuf Hall",
-      "slug": "yusuf-hall",
-      "jamah": {
-        "fajr": "07:30",
-        "zuhr": "12:45",
-        "asr": "14:30",
-        "magrib": "16:00",
         "isha": "19:30"
       }
     },
