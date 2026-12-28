@@ -14,6 +14,7 @@ Consumers typically set that as `MOSQUE_DATA_BASE_URL` and fetch:
 |------|---------|
 | `/mosque-index.json` | List of mosques + whether each has timings |
 | `/soon-today.json` | Today's jamah for every mosque (Soon tab; one request) |
+| `/hijri.json` | Hijri date for each day |
 | `/data/<slug>.json` | Per-mosque prayer times for the current scrape |
 
 Source of truth for TypeScript shapes: [`src/types.ts`](https://github.com/tan-ahmed/luton-prayer-times-scraper/blob/main/src/types.ts) in the scraper repo.
@@ -85,6 +86,23 @@ Notes:
 - Mosques are sorted A–Z by name. The app groups by jamah clock for the upcoming prayer.
 - `tomorrow` is optional: next calendar day's Fajr only. The Soon tab uses it after the last Isha jamah today (subtitle: “Tomorrow's Fajr jama'ah…”).
 - Rebuild without scraping: `npm run generate:soon`.
+
+---
+
+## `hijri.json`
+
+Hijri dates from Aladhan, so clients don't have to call it. Covers last month to two months ahead, refreshed on each run.
+
+```json
+{
+  "lastUpdated": "2026-12-28T21:30:00.000Z",
+  "days": {
+    "28-12-2026": { "day": "19", "month": "Rajab", "year": "1448" }
+  }
+}
+```
+
+`days` is keyed by `DD-MM-YYYY`. A date outside the range is missing, not empty.
 
 ---
 
