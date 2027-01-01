@@ -2,750 +2,750 @@
   "mosqueName": "Masjid-e-Noor",
   "timings": [
     {
-      "day": "Tuesday",
-      "date": "01-12-2026",
+      "day": "Friday",
+      "date": "01-01-2027",
       "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "16:00",
+      "magrib": "16:06",
       "isha": "19:30",
-      "sunrise": "07:47",
+      "sunrise": "08:09",
       "begins": {
-        "fajr": "05:44",
-        "zuhr": "11:59",
-        "asr": "14:07",
-        "magrib": "16:00",
-        "isha": "17:17",
-        "asrMithl1": "14:07",
-        "asrMithl2": "14:07"
-      },
-      "hijri": {
-        "day": "21",
-        "month": "Jumādá al-ākhirah",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Wednesday",
-      "date": "02-12-2026",
-      "fajr": "07:00",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:59",
-      "isha": "19:30",
-      "sunrise": "07:49",
-      "begins": {
-        "fajr": "05:45",
-        "zuhr": "11:59",
-        "asr": "14:07",
-        "magrib": "15:59",
-        "isha": "17:16",
-        "asrMithl1": "14:07",
-        "asrMithl2": "14:07"
-      },
-      "hijri": {
-        "day": "22",
-        "month": "Jumādá al-ākhirah",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Thursday",
-      "date": "03-12-2026",
-      "fajr": "07:00",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:58",
-      "isha": "19:30",
-      "sunrise": "07:50",
-      "begins": {
-        "fajr": "05:46",
-        "zuhr": "12:00",
-        "asr": "14:06",
-        "magrib": "15:58",
-        "isha": "17:16",
-        "asrMithl1": "14:06",
-        "asrMithl2": "14:06"
+        "fajr": "06:04",
+        "zuhr": "12:14",
+        "asr": "14:14",
+        "magrib": "16:06",
+        "isha": "17:25",
+        "asrMithl1": "14:14",
+        "asrMithl2": "14:14"
       },
       "hijri": {
         "day": "23",
-        "month": "Jumādá al-ākhirah",
+        "month": "Rajab",
         "year": "1448"
       }
     },
     {
-      "day": "Friday",
-      "date": "04-12-2026",
+      "day": "Saturday",
+      "date": "02-01-2027",
       "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:58",
+      "magrib": "16:07",
       "isha": "19:30",
-      "sunrise": "07:51",
+      "sunrise": "08:09",
       "begins": {
-        "fajr": "05:47",
-        "zuhr": "12:00",
-        "asr": "14:06",
-        "magrib": "15:58",
-        "isha": "17:16",
-        "asrMithl1": "14:06",
-        "asrMithl2": "14:06"
+        "fajr": "06:05",
+        "zuhr": "12:14",
+        "asr": "14:15",
+        "magrib": "16:07",
+        "isha": "17:26",
+        "asrMithl1": "14:15",
+        "asrMithl2": "14:15"
       },
       "hijri": {
         "day": "24",
-        "month": "Jumādá al-ākhirah",
+        "month": "Rajab",
         "year": "1448"
       }
     },
     {
-      "day": "Saturday",
-      "date": "05-12-2026",
+      "day": "Sunday",
+      "date": "03-01-2027",
       "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:57",
+      "magrib": "16:08",
       "isha": "19:30",
-      "sunrise": "07:52",
+      "sunrise": "08:09",
       "begins": {
-        "fajr": "05:48",
-        "zuhr": "12:01",
-        "asr": "14:05",
-        "magrib": "15:57",
-        "isha": "17:15",
-        "asrMithl1": "14:05",
-        "asrMithl2": "14:05"
+        "fajr": "06:05",
+        "zuhr": "12:14",
+        "asr": "14:16",
+        "magrib": "16:08",
+        "isha": "17:27",
+        "asrMithl1": "14:16",
+        "asrMithl2": "14:16"
       },
       "hijri": {
         "day": "25",
-        "month": "Jumādá al-ākhirah",
+        "month": "Rajab",
         "year": "1448"
       }
     },
     {
-      "day": "Sunday",
-      "date": "06-12-2026",
+      "day": "Monday",
+      "date": "04-01-2027",
       "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:57",
+      "magrib": "16:09",
       "isha": "19:30",
-      "sunrise": "07:54",
+      "sunrise": "08:09",
       "begins": {
-        "fajr": "05:49",
-        "zuhr": "12:01",
-        "asr": "14:05",
-        "magrib": "15:57",
-        "isha": "17:15",
-        "asrMithl1": "14:05",
-        "asrMithl2": "14:05"
+        "fajr": "06:05",
+        "zuhr": "12:15",
+        "asr": "14:17",
+        "magrib": "16:09",
+        "isha": "17:28",
+        "asrMithl1": "14:17",
+        "asrMithl2": "14:17"
       },
       "hijri": {
         "day": "26",
-        "month": "Jumādá al-ākhirah",
+        "month": "Rajab",
         "year": "1448"
       }
     },
     {
-      "day": "Monday",
-      "date": "07-12-2026",
-      "fajr": "07:15",
+      "day": "Tuesday",
+      "date": "05-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:57",
+      "magrib": "16:11",
       "isha": "19:30",
-      "sunrise": "07:55",
+      "sunrise": "08:09",
       "begins": {
-        "fajr": "05:50",
-        "zuhr": "12:01",
-        "asr": "14:05",
-        "magrib": "15:57",
-        "isha": "17:15",
-        "asrMithl1": "14:05",
-        "asrMithl2": "14:05"
+        "fajr": "06:04",
+        "zuhr": "12:15",
+        "asr": "14:19",
+        "magrib": "16:11",
+        "isha": "17:29",
+        "asrMithl1": "14:19",
+        "asrMithl2": "14:19"
       },
       "hijri": {
         "day": "27",
-        "month": "Jumādá al-ākhirah",
+        "month": "Rajab",
         "year": "1448"
       }
     },
     {
-      "day": "Tuesday",
-      "date": "08-12-2026",
-      "fajr": "07:15",
+      "day": "Wednesday",
+      "date": "06-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:56",
+      "magrib": "16:12",
       "isha": "19:30",
-      "sunrise": "07:56",
+      "sunrise": "08:08",
       "begins": {
-        "fajr": "05:51",
-        "zuhr": "12:02",
-        "asr": "14:04",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:04",
-        "asrMithl2": "14:04"
+        "fajr": "06:04",
+        "zuhr": "12:16",
+        "asr": "14:20",
+        "magrib": "16:12",
+        "isha": "17:30",
+        "asrMithl1": "14:20",
+        "asrMithl2": "14:20"
       },
       "hijri": {
         "day": "28",
-        "month": "Jumādá al-ākhirah",
+        "month": "Rajab",
         "year": "1448"
       }
     },
     {
-      "day": "Wednesday",
-      "date": "09-12-2026",
-      "fajr": "07:15",
+      "day": "Thursday",
+      "date": "07-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:56",
+      "magrib": "16:13",
       "isha": "19:30",
-      "sunrise": "07:57",
+      "sunrise": "08:08",
       "begins": {
-        "fajr": "05:52",
-        "zuhr": "12:02",
-        "asr": "14:04",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:04",
-        "asrMithl2": "14:04"
+        "fajr": "06:04",
+        "zuhr": "12:16",
+        "asr": "14:21",
+        "magrib": "16:13",
+        "isha": "17:31",
+        "asrMithl1": "14:21",
+        "asrMithl2": "14:21"
       },
       "hijri": {
         "day": "29",
-        "month": "Jumādá al-ākhirah",
+        "month": "Rajab",
         "year": "1448"
       }
     },
     {
-      "day": "Thursday",
-      "date": "10-12-2026",
-      "fajr": "07:15",
+      "day": "Friday",
+      "date": "08-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:56",
+      "magrib": "16:15",
       "isha": "19:30",
-      "sunrise": "07:58",
+      "sunrise": "08:08",
       "begins": {
-        "fajr": "05:53",
-        "zuhr": "12:02",
-        "asr": "14:04",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:04",
-        "asrMithl2": "14:04"
+        "fajr": "06:04",
+        "zuhr": "12:17",
+        "asr": "14:22",
+        "magrib": "16:15",
+        "isha": "17:32",
+        "asrMithl1": "14:22",
+        "asrMithl2": "14:22"
+      },
+      "hijri": {
+        "day": "30",
+        "month": "Rajab",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Saturday",
+      "date": "09-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:00",
+      "magrib": "16:16",
+      "isha": "19:30",
+      "sunrise": "08:07",
+      "begins": {
+        "fajr": "06:04",
+        "zuhr": "12:17",
+        "asr": "14:23",
+        "magrib": "16:16",
+        "isha": "17:33",
+        "asrMithl1": "14:23",
+        "asrMithl2": "14:23"
       },
       "hijri": {
         "day": "1",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Friday",
-      "date": "11-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:56",
-      "isha": "19:30",
-      "sunrise": "07:59",
-      "begins": {
-        "fajr": "05:54",
-        "zuhr": "12:03",
-        "asr": "14:04",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:04",
-        "asrMithl2": "14:04"
-      },
-      "hijri": {
-        "day": "2",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Saturday",
-      "date": "12-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:56",
-      "isha": "19:30",
-      "sunrise": "08:00",
-      "begins": {
-        "fajr": "05:55",
-        "zuhr": "12:04",
-        "asr": "14:04",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:04",
-        "asrMithl2": "14:04"
-      },
-      "hijri": {
-        "day": "3",
-        "month": "Rajab",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Sunday",
-      "date": "13-12-2026",
-      "fajr": "07:15",
+      "date": "10-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:56",
-      "isha": "19:30",
-      "sunrise": "08:01",
-      "begins": {
-        "fajr": "05:56",
-        "zuhr": "12:04",
-        "asr": "14:04",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:04",
-        "asrMithl2": "14:04"
-      },
-      "hijri": {
-        "day": "4",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Monday",
-      "date": "14-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:56",
-      "isha": "19:30",
-      "sunrise": "08:02",
-      "begins": {
-        "fajr": "05:56",
-        "zuhr": "12:05",
-        "asr": "14:04",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:04",
-        "asrMithl2": "14:04"
-      },
-      "hijri": {
-        "day": "5",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Tuesday",
-      "date": "15-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:56",
-      "isha": "19:30",
-      "sunrise": "08:03",
-      "begins": {
-        "fajr": "05:57",
-        "zuhr": "12:05",
-        "asr": "14:04",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:04",
-        "asrMithl2": "14:04"
-      },
-      "hijri": {
-        "day": "6",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Wednesday",
-      "date": "16-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:56",
-      "isha": "19:30",
-      "sunrise": "08:04",
-      "begins": {
-        "fajr": "05:58",
-        "zuhr": "12:06",
-        "asr": "14:05",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:05",
-        "asrMithl2": "14:05"
-      },
-      "hijri": {
-        "day": "7",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Thursday",
-      "date": "17-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:56",
-      "isha": "19:30",
-      "sunrise": "08:05",
-      "begins": {
-        "fajr": "05:59",
-        "zuhr": "12:06",
-        "asr": "14:05",
-        "magrib": "15:56",
-        "isha": "17:15",
-        "asrMithl1": "14:05",
-        "asrMithl2": "14:05"
-      },
-      "hijri": {
-        "day": "8",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Friday",
-      "date": "18-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:56",
-      "isha": "19:30",
-      "sunrise": "08:05",
-      "begins": {
-        "fajr": "05:59",
-        "zuhr": "12:06",
-        "asr": "14:05",
-        "magrib": "15:56",
-        "isha": "17:16",
-        "asrMithl1": "14:05",
-        "asrMithl2": "14:05"
-      },
-      "hijri": {
-        "day": "9",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Saturday",
-      "date": "19-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:57",
+      "magrib": "16:17",
       "isha": "19:30",
       "sunrise": "08:06",
       "begins": {
-        "fajr": "06:00",
-        "zuhr": "12:06",
-        "asr": "14:06",
-        "magrib": "15:57",
-        "isha": "17:16",
-        "asrMithl1": "14:06",
-        "asrMithl2": "14:06"
+        "fajr": "06:03",
+        "zuhr": "12:18",
+        "asr": "14:25",
+        "magrib": "16:17",
+        "isha": "17:35",
+        "asrMithl1": "14:25",
+        "asrMithl2": "14:25"
       },
       "hijri": {
-        "day": "10",
-        "month": "Rajab",
-        "year": "1448"
-      }
-    },
-    {
-      "day": "Sunday",
-      "date": "20-12-2026",
-      "fajr": "07:15",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "15:57",
-      "isha": "19:30",
-      "sunrise": "08:07",
-      "begins": {
-        "fajr": "06:01",
-        "zuhr": "12:07",
-        "asr": "14:06",
-        "magrib": "15:57",
-        "isha": "17:17",
-        "asrMithl1": "14:06",
-        "asrMithl2": "14:06"
-      },
-      "hijri": {
-        "day": "11",
-        "month": "Rajab",
+        "day": "2",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Monday",
-      "date": "21-12-2026",
-      "fajr": "07:15",
+      "date": "11-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:58",
+      "magrib": "16:19",
       "isha": "19:30",
-      "sunrise": "08:07",
+      "sunrise": "08:06",
       "begins": {
-        "fajr": "06:01",
-        "zuhr": "12:08",
-        "asr": "14:06",
-        "magrib": "15:58",
-        "isha": "17:17",
-        "asrMithl1": "14:06",
-        "asrMithl2": "14:06"
+        "fajr": "06:03",
+        "zuhr": "12:18",
+        "asr": "14:26",
+        "magrib": "16:19",
+        "isha": "17:36",
+        "asrMithl1": "14:26",
+        "asrMithl2": "14:26"
       },
       "hijri": {
-        "day": "12",
-        "month": "Rajab",
+        "day": "3",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Tuesday",
-      "date": "22-12-2026",
-      "fajr": "07:15",
+      "date": "12-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:58",
+      "magrib": "16:20",
       "isha": "19:30",
-      "sunrise": "08:08",
+      "sunrise": "08:05",
       "begins": {
-        "fajr": "06:02",
-        "zuhr": "12:08",
-        "asr": "14:07",
-        "magrib": "15:58",
-        "isha": "17:17",
-        "asrMithl1": "14:07",
-        "asrMithl2": "14:07"
+        "fajr": "06:03",
+        "zuhr": "12:18",
+        "asr": "14:28",
+        "magrib": "16:20",
+        "isha": "17:37",
+        "asrMithl1": "14:28",
+        "asrMithl2": "14:28"
       },
       "hijri": {
-        "day": "13",
-        "month": "Rajab",
+        "day": "4",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Wednesday",
-      "date": "23-12-2026",
-      "fajr": "07:15",
+      "date": "13-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:59",
+      "magrib": "16:22",
       "isha": "19:30",
-      "sunrise": "08:08",
+      "sunrise": "08:05",
       "begins": {
         "fajr": "06:02",
-        "zuhr": "12:09",
-        "asr": "14:08",
-        "magrib": "15:59",
-        "isha": "17:18",
-        "asrMithl1": "14:08",
-        "asrMithl2": "14:08"
+        "zuhr": "12:19",
+        "asr": "14:29",
+        "magrib": "16:22",
+        "isha": "17:38",
+        "asrMithl1": "14:29",
+        "asrMithl2": "14:29"
       },
       "hijri": {
-        "day": "14",
-        "month": "Rajab",
+        "day": "5",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Thursday",
-      "date": "24-12-2026",
-      "fajr": "07:15",
+      "date": "14-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "15:59",
+      "magrib": "16:23",
       "isha": "19:30",
-      "sunrise": "08:08",
+      "sunrise": "08:04",
       "begins": {
-        "fajr": "06:03",
-        "zuhr": "12:09",
-        "asr": "14:08",
-        "magrib": "15:59",
-        "isha": "17:19",
-        "asrMithl1": "14:08",
-        "asrMithl2": "14:08"
+        "fajr": "06:02",
+        "zuhr": "12:19",
+        "asr": "14:30",
+        "magrib": "16:23",
+        "isha": "17:40",
+        "asrMithl1": "14:30",
+        "asrMithl2": "14:30"
       },
       "hijri": {
-        "day": "15",
-        "month": "Rajab",
+        "day": "6",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Friday",
-      "date": "25-12-2026",
-      "fajr": "07:15",
+      "date": "15-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "16:00",
+      "magrib": "16:25",
       "isha": "19:30",
-      "sunrise": "08:09",
+      "sunrise": "08:03",
       "begins": {
-        "fajr": "06:03",
-        "zuhr": "12:10",
-        "asr": "14:09",
-        "magrib": "16:00",
-        "isha": "17:19",
-        "asrMithl1": "14:09",
-        "asrMithl2": "14:09"
+        "fajr": "06:01",
+        "zuhr": "12:19",
+        "asr": "14:32",
+        "magrib": "16:25",
+        "isha": "17:41",
+        "asrMithl1": "14:32",
+        "asrMithl2": "14:32"
       },
       "hijri": {
-        "day": "16",
-        "month": "Rajab",
+        "day": "7",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Saturday",
-      "date": "26-12-2026",
-      "fajr": "07:15",
+      "date": "16-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "16:01",
+      "magrib": "16:26",
       "isha": "19:30",
-      "sunrise": "08:09",
+      "sunrise": "08:03",
       "begins": {
-        "fajr": "06:03",
-        "zuhr": "12:10",
-        "asr": "14:10",
-        "magrib": "16:01",
-        "isha": "17:20",
-        "asrMithl1": "14:10",
-        "asrMithl2": "14:10"
+        "fajr": "06:01",
+        "zuhr": "12:20",
+        "asr": "14:33",
+        "magrib": "16:26",
+        "isha": "17:42",
+        "asrMithl1": "14:33",
+        "asrMithl2": "14:33"
       },
       "hijri": {
-        "day": "17",
-        "month": "Rajab",
+        "day": "8",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Sunday",
-      "date": "27-12-2026",
-      "fajr": "07:15",
+      "date": "17-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "16:01",
+      "magrib": "16:28",
       "isha": "19:30",
-      "sunrise": "08:09",
+      "sunrise": "08:01",
       "begins": {
-        "fajr": "06:04",
-        "zuhr": "12:11",
-        "asr": "14:10",
-        "magrib": "16:01",
-        "isha": "17:21",
-        "asrMithl1": "14:10",
-        "asrMithl2": "14:10"
+        "fajr": "06:00",
+        "zuhr": "12:20",
+        "asr": "14:35",
+        "magrib": "16:28",
+        "isha": "17:44",
+        "asrMithl1": "14:35",
+        "asrMithl2": "14:35"
       },
       "hijri": {
-        "day": "18",
-        "month": "Rajab",
+        "day": "9",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Monday",
-      "date": "28-12-2026",
-      "fajr": "07:15",
+      "date": "18-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
       "asr": "15:00",
-      "magrib": "16:02",
+      "magrib": "16:30",
       "isha": "19:30",
-      "sunrise": "08:09",
+      "sunrise": "08:00",
       "begins": {
-        "fajr": "06:04",
-        "zuhr": "12:11",
-        "asr": "14:11",
-        "magrib": "16:02",
-        "isha": "17:21",
-        "asrMithl1": "14:11",
-        "asrMithl2": "14:11"
+        "fajr": "05:59",
+        "zuhr": "12:20",
+        "asr": "14:36",
+        "magrib": "16:30",
+        "isha": "17:45",
+        "asrMithl1": "14:36",
+        "asrMithl2": "14:36"
       },
       "hijri": {
-        "day": "19",
-        "month": "Rajab",
+        "day": "10",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Tuesday",
-      "date": "29-12-2026",
-      "fajr": "07:15",
+      "date": "19-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "16:03",
+      "asr": "15:15",
+      "magrib": "16:31",
       "isha": "19:30",
-      "sunrise": "08:09",
+      "sunrise": "07:59",
       "begins": {
-        "fajr": "06:04",
-        "zuhr": "12:12",
-        "asr": "14:12",
-        "magrib": "16:03",
-        "isha": "17:22",
-        "asrMithl1": "14:12",
-        "asrMithl2": "14:12"
+        "fajr": "05:59",
+        "zuhr": "12:21",
+        "asr": "14:38",
+        "magrib": "16:31",
+        "isha": "17:47",
+        "asrMithl1": "14:38",
+        "asrMithl2": "14:38"
       },
       "hijri": {
-        "day": "20",
-        "month": "Rajab",
+        "day": "11",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Wednesday",
-      "date": "30-12-2026",
-      "fajr": "07:15",
+      "date": "20-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "16:03",
+      "asr": "15:15",
+      "magrib": "16:33",
       "isha": "19:30",
-      "sunrise": "08:09",
+      "sunrise": "07:58",
       "begins": {
-        "fajr": "06:04",
-        "zuhr": "12:12",
-        "asr": "14:13",
-        "magrib": "16:03",
-        "isha": "17:23",
-        "asrMithl1": "14:13",
-        "asrMithl2": "14:13"
+        "fajr": "05:58",
+        "zuhr": "12:21",
+        "asr": "14:40",
+        "magrib": "16:33",
+        "isha": "17:48",
+        "asrMithl1": "14:40",
+        "asrMithl2": "14:40"
       },
       "hijri": {
-        "day": "21",
-        "month": "Rajab",
+        "day": "12",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     },
     {
       "day": "Thursday",
-      "date": "31-12-2026",
-      "fajr": "07:15",
+      "date": "21-01-2027",
+      "fajr": "07:00",
       "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "16:03",
+      "asr": "15:15",
+      "magrib": "16:35",
       "isha": "19:30",
-      "sunrise": "08:09",
+      "sunrise": "07:57",
       "begins": {
-        "fajr": "06:04",
-        "zuhr": "12:12",
-        "asr": "14:13",
-        "magrib": "16:03",
-        "isha": "17:23",
-        "asrMithl1": "14:13",
-        "asrMithl2": "14:13"
+        "fajr": "05:57",
+        "zuhr": "12:21",
+        "asr": "14:41",
+        "magrib": "16:35",
+        "isha": "17:50",
+        "asrMithl1": "14:41",
+        "asrMithl2": "14:41"
+      },
+      "hijri": {
+        "day": "13",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Friday",
+      "date": "22-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:36",
+      "isha": "19:30",
+      "sunrise": "07:56",
+      "begins": {
+        "fajr": "05:56",
+        "zuhr": "12:22",
+        "asr": "14:43",
+        "magrib": "16:36",
+        "isha": "17:51",
+        "asrMithl1": "14:43",
+        "asrMithl2": "14:43"
+      },
+      "hijri": {
+        "day": "14",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Saturday",
+      "date": "23-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:38",
+      "isha": "19:30",
+      "sunrise": "07:55",
+      "begins": {
+        "fajr": "05:55",
+        "zuhr": "12:22",
+        "asr": "14:45",
+        "magrib": "16:38",
+        "isha": "17:53",
+        "asrMithl1": "14:45",
+        "asrMithl2": "14:45"
+      },
+      "hijri": {
+        "day": "15",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Sunday",
+      "date": "24-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:40",
+      "isha": "19:30",
+      "sunrise": "07:54",
+      "begins": {
+        "fajr": "05:54",
+        "zuhr": "12:22",
+        "asr": "14:46",
+        "magrib": "16:40",
+        "isha": "17:54",
+        "asrMithl1": "14:46",
+        "asrMithl2": "14:46"
+      },
+      "hijri": {
+        "day": "16",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Monday",
+      "date": "25-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:42",
+      "isha": "19:30",
+      "sunrise": "07:52",
+      "begins": {
+        "fajr": "05:54",
+        "zuhr": "12:22",
+        "asr": "14:48",
+        "magrib": "16:42",
+        "isha": "17:56",
+        "asrMithl1": "14:48",
+        "asrMithl2": "14:48"
+      },
+      "hijri": {
+        "day": "17",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Tuesday",
+      "date": "26-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:43",
+      "isha": "19:30",
+      "sunrise": "07:51",
+      "begins": {
+        "fajr": "05:53",
+        "zuhr": "12:23",
+        "asr": "14:50",
+        "magrib": "16:43",
+        "isha": "17:57",
+        "asrMithl1": "14:50",
+        "asrMithl2": "14:50"
+      },
+      "hijri": {
+        "day": "18",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Wednesday",
+      "date": "27-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:45",
+      "isha": "19:30",
+      "sunrise": "07:50",
+      "begins": {
+        "fajr": "05:51",
+        "zuhr": "12:23",
+        "asr": "14:51",
+        "magrib": "16:45",
+        "isha": "17:59",
+        "asrMithl1": "14:51",
+        "asrMithl2": "14:51"
+      },
+      "hijri": {
+        "day": "19",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Thursday",
+      "date": "28-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:47",
+      "isha": "19:30",
+      "sunrise": "07:48",
+      "begins": {
+        "fajr": "05:50",
+        "zuhr": "12:23",
+        "asr": "14:53",
+        "magrib": "16:47",
+        "isha": "18:00",
+        "asrMithl1": "14:53",
+        "asrMithl2": "14:53"
+      },
+      "hijri": {
+        "day": "20",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Friday",
+      "date": "29-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:49",
+      "isha": "19:30",
+      "sunrise": "07:47",
+      "begins": {
+        "fajr": "05:49",
+        "zuhr": "12:23",
+        "asr": "14:55",
+        "magrib": "16:49",
+        "isha": "18:02",
+        "asrMithl1": "14:55",
+        "asrMithl2": "14:55"
+      },
+      "hijri": {
+        "day": "21",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Saturday",
+      "date": "30-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:51",
+      "isha": "19:30",
+      "sunrise": "07:45",
+      "begins": {
+        "fajr": "05:48",
+        "zuhr": "12:23",
+        "asr": "14:56",
+        "magrib": "16:51",
+        "isha": "18:03",
+        "asrMithl1": "14:56",
+        "asrMithl2": "14:56"
       },
       "hijri": {
         "day": "22",
-        "month": "Rajab",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Sunday",
+      "date": "31-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:15",
+      "magrib": "16:53",
+      "isha": "19:30",
+      "sunrise": "07:44",
+      "begins": {
+        "fajr": "05:47",
+        "zuhr": "12:23",
+        "asr": "14:58",
+        "magrib": "16:53",
+        "isha": "18:05",
+        "asrMithl1": "14:58",
+        "asrMithl2": "14:58"
+      },
+      "hijri": {
+        "day": "23",
+        "month": "Shaʿbān",
         "year": "1448"
       }
     }
   ],
-  "lastChecked": "2026-12-31T10:35:24.306Z",
+  "lastChecked": "2027-01-01T01:08:32.302Z",
   "isStale": false
 }
