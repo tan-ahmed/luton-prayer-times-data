@@ -1,6 +1,6 @@
 {
   "date": "01-01-2027",
-  "lastUpdated": "2027-01-01T08:53:01.333Z",
+  "lastUpdated": "2027-01-01T10:55:16.330Z",
   "mosques": [
     {
       "name": "Al Furqan",
@@ -18,10 +18,10 @@
       "slug": "al-hira-centre",
       "jamah": {
         "fajr": "07:00",
-        "zuhr": "12:45",
-        "asr": "14:45",
-        "magrib": "16:05",
-        "isha": "19:00"
+        "zuhr": "12:08",
+        "asr": "13:46",
+        "magrib": "16:04",
+        "isha": "18:45"
       }
     },
     {
@@ -322,7 +322,7 @@
       {
         "name": "Al Hira Centre",
         "slug": "al-hira-centre",
-        "fajr": "07:00"
+        "fajr": "06:07"
       },
       {
         "name": "Al Jalal Masjid",
