@@ -2,6 +2,30 @@
   "mosqueName": "Bury Park Jamia Masjid",
   "timings": [
     {
+      "day": "Friday",
+      "date": "01-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:00",
+      "magrib": "16:06",
+      "isha": "19:30",
+      "sunrise": "08:09",
+      "begins": {
+        "fajr": "06:04",
+        "zuhr": "12:14",
+        "asr": "14:14",
+        "magrib": "16:01",
+        "isha": "17:25",
+        "asrMithl1": "14:14",
+        "asrMithl2": "14:14"
+      },
+      "hijri": {
+        "day": "23",
+        "month": "Rajab",
+        "year": "1448"
+      }
+    },
+    {
       "day": "Saturday",
       "date": "02-01-2027",
       "fajr": "07:00",
@@ -434,30 +458,6 @@
       }
     },
     {
-      "day": "Thursday",
-      "date": "21-01-2027",
-      "fajr": "07:00",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "16:35",
-      "isha": "19:30",
-      "sunrise": "07:57",
-      "begins": {
-        "fajr": "05:57",
-        "zuhr": "12:21",
-        "asr": "14:41",
-        "magrib": "16:30",
-        "isha": "17:50",
-        "asrMithl1": "14:41",
-        "asrMithl2": "14:41"
-      },
-      "hijri": {
-        "day": "13",
-        "month": "Shaʿbān",
-        "year": "1448"
-      }
-    },
-    {
       "day": "Wednesday",
       "date": "20-01-2027",
       "fajr": "07:00",
@@ -477,6 +477,30 @@
       },
       "hijri": {
         "day": "12",
+        "month": "Shaʿbān",
+        "year": "1448"
+      }
+    },
+    {
+      "day": "Thursday",
+      "date": "21-01-2027",
+      "fajr": "07:00",
+      "zuhr": "13:00",
+      "asr": "15:00",
+      "magrib": "16:35",
+      "isha": "19:30",
+      "sunrise": "07:57",
+      "begins": {
+        "fajr": "05:57",
+        "zuhr": "12:21",
+        "asr": "14:41",
+        "magrib": "16:30",
+        "isha": "17:50",
+        "asrMithl1": "14:41",
+        "asrMithl2": "14:41"
+      },
+      "hijri": {
+        "day": "13",
         "month": "Shaʿbān",
         "year": "1448"
       }
@@ -720,32 +744,8 @@
         "month": "Shaʿbān",
         "year": "1448"
       }
-    },
-    {
-      "day": "Friday",
-      "date": "01-01-2027",
-      "fajr": "07:00",
-      "zuhr": "13:00",
-      "asr": "15:00",
-      "magrib": "16:06",
-      "isha": "19:30",
-      "sunrise": "08:09",
-      "begins": {
-        "fajr": "06:04",
-        "zuhr": "12:14",
-        "asr": "14:14",
-        "magrib": "16:01",
-        "isha": "17:25",
-        "asrMithl1": "14:14",
-        "asrMithl2": "14:14"
-      },
-      "hijri": {
-        "day": "23",
-        "month": "Rajab",
-        "year": "1448"
-      }
     }
   ],
-  "lastChecked": "2027-01-01T15:45:29.584Z",
+  "lastChecked": "2027-01-01T15:46:35.744Z",
   "isStale": false
 }
